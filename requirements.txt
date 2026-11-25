@@ -1,0 +1,12 @@
+# Install unsloth first WITHOUT pinning transformers; it pulls a compatible version.
+unsloth
+datasets
+evaluate
+bert-score
+sentence-transformers
+sacrebleu
+rouge-score
+nltk
+imagehash
+huggingface_hub
+pytest
