@@ -57,6 +57,35 @@ The notebooks and cells were run on single NVIDIA T4 GPUs on Kaggle and Colab. S
 - **Study outputs:** frozen split manifests (including the fresh ROCO split for ensemble v2), the saved ensemble v2 plan, all generated captions, per-sample scores and monitor logs: https://huggingface.co/datasets/WafaaFraih/mc-study-v1
 - **LoRA adapters:** one Hugging Face model repository per run, `https://huggingface.co/WafaaFraih/mc-{model}-{stage}-s{seed}` (for example `WafaaFraih/mc-llama32v_11b-sftresp-s3407`). Only repositories with the `mc-` prefix belong to this study.
 
+### LoRA adapters (24 repositories)
+
+Stage names: `sftresp` = loss on the response only; `sftfull` = loss on the full sequence with a supervised stop token; `sftnative` = PaliGemma trained and evaluated with its native task prefix; `sft` = first-round run (`mc_study/evaluate_runs.py`, `real_stage`): response-only for PaliGemma, full-sequence for the chat models, and without a supervised stop token for LLaVA-1.5 and LLaVA-NeXT.
+
+- [WafaaFraih/mc-llama32v_11b-sft-s3407](https://huggingface.co/WafaaFraih/mc-llama32v_11b-sft-s3407)
+- [WafaaFraih/mc-llama32v_11b-sftresp-s3407](https://huggingface.co/WafaaFraih/mc-llama32v_11b-sftresp-s3407)
+- [WafaaFraih/mc-llava15_7b-sft-s3407](https://huggingface.co/WafaaFraih/mc-llava15_7b-sft-s3407)
+- [WafaaFraih/mc-llava15_7b-sftfull-s3407](https://huggingface.co/WafaaFraih/mc-llava15_7b-sftfull-s3407)
+- [WafaaFraih/mc-llava15_7b-sftresp-s3407](https://huggingface.co/WafaaFraih/mc-llava15_7b-sftresp-s3407)
+- [WafaaFraih/mc-llavanext_7b-sft-s3407](https://huggingface.co/WafaaFraih/mc-llavanext_7b-sft-s3407)
+- [WafaaFraih/mc-llavanext_7b-sftresp-s3407](https://huggingface.co/WafaaFraih/mc-llavanext_7b-sftresp-s3407)
+- [WafaaFraih/mc-paligemma3b-sft-s3407](https://huggingface.co/WafaaFraih/mc-paligemma3b-sft-s3407)
+- [WafaaFraih/mc-paligemma3b-sftfull-s1234](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftfull-s1234)
+- [WafaaFraih/mc-paligemma3b-sftfull-s3407](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftfull-s3407)
+- [WafaaFraih/mc-paligemma3b-sftfull-s42](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftfull-s42)
+- [WafaaFraih/mc-paligemma3b-sftnative-s1234](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftnative-s1234)
+- [WafaaFraih/mc-paligemma3b-sftnative-s3407](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftnative-s3407)
+- [WafaaFraih/mc-paligemma3b-sftnative-s42](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftnative-s42)
+- [WafaaFraih/mc-paligemma3b-sftresp-s1234](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftresp-s1234)
+- [WafaaFraih/mc-paligemma3b-sftresp-s3407](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftresp-s3407)
+- [WafaaFraih/mc-paligemma3b-sftresp-s42](https://huggingface.co/WafaaFraih/mc-paligemma3b-sftresp-s42)
+- [WafaaFraih/mc-qwen2vl_7b-sft-s3407](https://huggingface.co/WafaaFraih/mc-qwen2vl_7b-sft-s3407)
+- [WafaaFraih/mc-qwen2vl_7b-sftresp-s1234](https://huggingface.co/WafaaFraih/mc-qwen2vl_7b-sftresp-s1234)
+- [WafaaFraih/mc-qwen2vl_7b-sftresp-s3407](https://huggingface.co/WafaaFraih/mc-qwen2vl_7b-sftresp-s3407)
+- [WafaaFraih/mc-qwen2vl_7b-sftresp-s42](https://huggingface.co/WafaaFraih/mc-qwen2vl_7b-sftresp-s42)
+- [WafaaFraih/mc-qwen3vl_8b-sftresp-s1234](https://huggingface.co/WafaaFraih/mc-qwen3vl_8b-sftresp-s1234)
+- [WafaaFraih/mc-qwen3vl_8b-sftresp-s3407](https://huggingface.co/WafaaFraih/mc-qwen3vl_8b-sftresp-s3407)
+- [WafaaFraih/mc-qwen3vl_8b-sftresp-s42](https://huggingface.co/WafaaFraih/mc-qwen3vl_8b-sftresp-s42)
+
 ## Running
 
 1. Use a T4 GPU session on Kaggle or Colab with internet access.
