@@ -55,7 +55,7 @@ The notebooks and cells were run on single NVIDIA T4 GPUs on Kaggle and Colab. S
 - **ROCO-radiology:** `eltorio/ROCO-radiology` on the Hugging Face Hub.
 - **MultiCaRe:** Zenodo record 20416562, version 3.0.1.
 - **Study outputs:** frozen split manifests (including the fresh ROCO split for ensemble v2), the saved ensemble v2 plan, all generated captions, per-sample scores and monitor logs: https://huggingface.co/datasets/WafaaFraih/mc-study-v1
-- **LoRA adapters:** https://huggingface.co/WafaaFraih (named `mc-{model}-{stage}-s{seed}`).
+- **LoRA adapters:** one Hugging Face model repository per run, `https://huggingface.co/WafaaFraih/mc-{model}-{stage}-s{seed}` (for example `WafaaFraih/mc-llama32v_11b-sftresp-s3407`). Only repositories with the `mc-` prefix belong to this study.
 
 ## Running
 
@@ -67,6 +67,8 @@ The notebooks and cells were run on single NVIDIA T4 GPUs on Kaggle and Colab. S
 Software versions are recorded in every output row and in the paper's Supplementary Section S1.1. The main ones are Unsloth 2026.9–2026.10 and Transformers 5.5.0 or 5.16.1.
 
 Greedy decoding with 4-bit weights and fp16 is not bit-identical across sessions. In one repeated run, 16 of 300 captions differed, and the diversity measures moved by at most one point.
+
+One identifier of an adapter from an earlier, unrelated experiment has been replaced by a placeholder in the code; that adapter is not used in any result reported in the paper.
 
 ## Tests
 
